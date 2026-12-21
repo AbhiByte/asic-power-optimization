@@ -6,6 +6,8 @@ The project includes an RTL-to-GDSII baseline, a post-CTS candidate scanner, and
 
 **[Start with the project tickets](PROJECT.md)** for a step-by-step lab without worked solutions.
 
+Worked notes — [01 · Inverters](notes/01-inverters.md) · [02 · Timing tables](notes/02-timing.md) · [03 · GCD and synthesis](notes/03-gcd.md)
+
 ## Quick start
 
 Install Docker and Python 3. The scripts use a pinned Linux amd64 image and require x86 emulation on Apple Silicon. The first run downloads the image if needed and generates local files under `runs/`.
