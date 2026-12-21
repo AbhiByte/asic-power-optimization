@@ -4,6 +4,8 @@ An OpenROAD experiment on a 16-bit GCD circuit using ASAP7 LVT and RVT cells at 
 
 The project includes an RTL-to-GDSII baseline, a post-CTS candidate scanner, and a reproducible single-cell swap. Automated gate sizing and Vt selection are planned extensions.
 
+**[Start with the project tickets](PROJECT.md)** for a step-by-step lab without worked solutions.
+
 ## Quick start
 
 Install Docker and Python 3. The scripts use a pinned Linux amd64 image and require x86 emulation on Apple Silicon. The first run downloads the image if needed and generates local files under `runs/`.
