@@ -1,0 +1,14 @@
+Total                2.418151e-04 1.151179e-04 5.199419e-08 3.569850e-04 100.0%
+VT REVERT(setup) u10 AO21x1_ASAP7_75t_L -> AO21x1_ASAP7_75t_R | local 296.383->292.845 setup 99.331->99.516 hold 39.911->39.911 ps | leakage 51.99419->51.35198 nW total 356.984965->356.939185 uW
+VT REVERT(setup) u14 XOR2x2_ASAP7_75t_L -> XOR2x2_ASAP7_75t_R | local 288.574->280.068 setup 99.331->99.469 hold 39.911->39.911 ps | leakage 51.99419->50.86939 nW total 356.984965->356.982753 uW
+VT REVERT(total_power,setup) u61 XNOR2x2_ASAP7_75t_L -> XNOR2x2_ASAP7_75t_R | local 176.893->171.786 setup 99.331->99.331 hold 39.911->39.911 ps | leakage 51.99419->50.88141 nW total 356.984965->356.995326 uW
+VT REVERT(setup) u117 AO221x1_ASAP7_75t_L -> AO221x1_ASAP7_75t_R | local 161.170->156.973 setup 99.331->99.331 hold 39.911->39.911 ps | leakage 51.99419->51.42963 nW total 356.984965->356.919918 uW
+VT REVERT(total_power,setup) u77 XNOR2x2_ASAP7_75t_L -> XNOR2x2_ASAP7_75t_R | local 152.859->147.964 setup 99.331->99.331 hold 39.911->39.911 ps | leakage 51.99419->50.88534 nW total 356.984965->357.005832 uW
+VT REVERT(setup) u78 OR2x2_ASAP7_75t_L -> OR2x2_ASAP7_75t_R | local 148.970->144.550 setup 99.331->99.329 hold 39.911->39.911 ps | leakage 51.99419->51.26314 nW total 356.984965->356.938312 uW
+VT REVERT(setup) u52 INVx1_ASAP7_75t_L -> INVx1_ASAP7_75t_R | local 147.761->144.144 setup 99.331->99.331 hold 39.911->39.911 ps | leakage 51.99419->51.75018 nW total 356.984965->356.959295 uW
+VT REVERT(setup) u22 INVx1_ASAP7_75t_L -> INVx1_ASAP7_75t_R | local 119.474->115.971 setup 99.331->99.331 hold 39.911->39.911 ps | leakage 51.99419->51.75011 nW total 356.984965->356.957346 uW
+VT REVERT(setup) u133 XNOR2x2_ASAP7_75t_L -> XNOR2x2_ASAP7_75t_R | local 99.331->94.048 setup 99.331->94.048 hold 39.911->39.911 ps | leakage 51.99419->50.88253 nW total 356.984965->356.976350 uW
+VT SUMMARY kept=0 reverted=9 skipped=0 leakage_saved=0.000% total_saved=0.0000%
+worst slack max 99.33
+worst slack min 39.91
+Total                2.418151e-04 1.151179e-04 5.199419e-08 3.569850e-04 100.0%
